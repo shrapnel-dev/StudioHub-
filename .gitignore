@@ -1,4 +1,9 @@
-node_modules/
+# Local configuration with real credentials — never commit
+config/config.php
+
+# OS / editor
 .DS_Store
 *.log
+
+# Test temp files
 tests/.bundle.test.js
